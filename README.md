@@ -1,5 +1,9 @@
 # Anime Anikator
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+
 A React + Vite web app where users think of an anime character and the app guesses it with a weighted Anikator-style engine.
 
 ## Features
